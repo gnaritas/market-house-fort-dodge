@@ -1,0 +1,406 @@
+{
+ "desktop:/": {
+  "vw": 1280,
+  "clipped": [
+   {
+    "tag": "A",
+    "txt": "Skip to content",
+    "right": -9882,
+    "left": -9999,
+    "vw": 1280
+   }
+  ],
+  "navLinks": [],
+  "headerRect": {
+   "l": 0,
+   "r": 1280,
+   "w": 1280
+  },
+  "taResize": null,
+  "lineOverlaps": [],
+  "olInfo": [],
+  "gridInfo": null,
+  "ctaBtns": [],
+  "footCols": [],
+  "h1Info": {
+   "right": 752,
+   "vw": 658,
+   "txt": "Shop it.Make it.Take it home."
+  }
+ },
+ "desktop:/experiences": {
+  "vw": 1280,
+  "clipped": [
+   {
+    "tag": "A",
+    "txt": "Skip to content",
+    "right": -9882,
+    "left": -9999,
+    "vw": 1280
+   }
+  ],
+  "navLinks": [],
+  "headerRect": {
+   "l": 0,
+   "r": 1280,
+   "w": 1280
+  },
+  "taResize": null,
+  "lineOverlaps": [],
+  "olInfo": [],
+  "gridInfo": null,
+  "ctaBtns": [],
+  "footCols": [],
+  "h1Info": {
+   "right": 1186,
+   "vw": 1092,
+   "txt": "Everything you can make at Market House."
+  }
+ },
+ "desktop:/hat-tote-customization-fort-dodge-ia": {
+  "vw": 1280,
+  "clipped": [
+   {
+    "tag": "A",
+    "txt": "Skip to content",
+    "right": -9882,
+    "left": -9999,
+    "vw": 1280
+   }
+  ],
+  "navLinks": [],
+  "headerRect": {
+   "l": 0,
+   "r": 1280,
+   "w": 1280
+  },
+  "taResize": null,
+  "lineOverlaps": [],
+  "olInfo": [],
+  "gridInfo": null,
+  "ctaBtns": [],
+  "footCols": [],
+  "h1Info": {
+   "right": 1186,
+   "vw": 1092,
+   "txt": "Hat & tote customization"
+  }
+ },
+ "desktop:/contact": {
+  "vw": 1280,
+  "clipped": [
+   {
+    "tag": "A",
+    "txt": "Skip to content",
+    "right": -9882,
+    "left": -9999,
+    "vw": 1280
+   }
+  ],
+  "navLinks": [],
+  "headerRect": {
+   "l": 0,
+   "r": 1280,
+   "w": 1280
+  },
+  "taResize": "vertical",
+  "lineOverlaps": [],
+  "olInfo": [],
+  "gridInfo": null,
+  "ctaBtns": [],
+  "footCols": [],
+  "h1Info": {
+   "right": 1186,
+   "vw": 1092,
+   "txt": "Talk to the shop."
+  }
+ },
+ "desktop:/privacy": {
+  "vw": 1280,
+  "clipped": [
+   {
+    "tag": "A",
+    "txt": "Skip to content",
+    "right": -9882,
+    "left": -9999,
+    "vw": 1280
+   }
+  ],
+  "navLinks": [],
+  "headerRect": {
+   "l": 0,
+   "r": 1280,
+   "w": 1280
+  },
+  "taResize": null,
+  "lineOverlaps": [],
+  "olInfo": [],
+  "gridInfo": null,
+  "ctaBtns": [],
+  "footCols": [],
+  "h1Info": {
+   "right": 1186,
+   "vw": 1092,
+   "txt": "Small shop, small footprint."
+  }
+ },
+ "desktop:/workshop-rentals-fort-dodge-ia": {
+  "vw": 1280,
+  "clipped": [
+   {
+    "tag": "A",
+    "txt": "Skip to content",
+    "right": -9882,
+    "left": -9999,
+    "vw": 1280
+   }
+  ],
+  "navLinks": [],
+  "headerRect": {
+   "l": 0,
+   "r": 1280,
+   "w": 1280
+  },
+  "taResize": null,
+  "lineOverlaps": [],
+  "olInfo": [],
+  "gridInfo": null,
+  "ctaBtns": [],
+  "footCols": [],
+  "h1Info": {
+   "right": 1186,
+   "vw": 1092,
+   "txt": "The Workshop"
+  }
+ },
+ "mobile:/": {
+  "vw": 390,
+  "clipped": [
+   {
+    "tag": "A",
+    "txt": "Skip to content",
+    "right": -9882,
+    "left": -9999,
+    "vw": 390
+   }
+  ],
+  "navLinks": [],
+  "headerRect": {
+   "l": 0,
+   "r": 390,
+   "w": 390
+  },
+  "taResize": null,
+  "lineOverlaps": [],
+  "olInfo": [],
+  "gridInfo": null,
+  "ctaBtns": [],
+  "footCols": [],
+  "h1Info": {
+   "right": 366,
+   "vw": 342,
+   "txt": "Shop it.Make it.Take it home."
+  }
+ },
+ "mobile:/experiences": {
+  "vw": 390,
+  "clipped": [
+   {
+    "tag": "A",
+    "txt": "Skip to content",
+    "right": -9882,
+    "left": -9999,
+    "vw": 390
+   },
+   {
+    "tag": "A",
+    "txt": "Charm bar & permanent jewelryPick charms",
+    "right": 392,
+    "left": 24,
+    "vw": 390
+   },
+   {
+    "tag": "A",
+    "txt": "Candle makingChoose a scent, pour it you",
+    "right": 392,
+    "left": 24,
+    "vw": 390
+   },
+   {
+    "tag": "A",
+    "txt": "Custom perfumeBlend your own scent from ",
+    "right": 392,
+    "left": 24,
+    "vw": 390
+   },
+   {
+    "tag": "A",
+    "txt": "Hat & tote customizationBring the idea; ",
+    "right": 392,
+    "left": 24,
+    "vw": 390
+   },
+   {
+    "tag": "A",
+    "txt": "Embroidered apparelBeautiful embroidered",
+    "right": 392,
+    "left": 24,
+    "vw": 390
+   },
+   {
+    "tag": "A",
+    "txt": "Personalized giftsGifts made personal on",
+    "right": 392,
+    "left": 24,
+    "vw": 390
+   },
+   {
+    "tag": "A",
+    "txt": "The WorkshopA rentable party room with a",
+    "right": 392,
+    "left": 24,
+    "vw": 390
+   },
+   {
+    "tag": "A",
+    "txt": "Classes & workshopsClass nights and grou",
+    "right": 392,
+    "left": 24,
+    "vw": 390
+   }
+  ],
+  "navLinks": [],
+  "headerRect": {
+   "l": 0,
+   "r": 390,
+   "w": 390
+  },
+  "taResize": null,
+  "lineOverlaps": [],
+  "olInfo": [],
+  "gridInfo": null,
+  "ctaBtns": [],
+  "footCols": [],
+  "h1Info": {
+   "right": 366,
+   "vw": 342,
+   "txt": "Everything you can make at Market House."
+  }
+ },
+ "mobile:/hat-tote-customization-fort-dodge-ia": {
+  "vw": 390,
+  "clipped": [
+   {
+    "tag": "A",
+    "txt": "Skip to content",
+    "right": -9882,
+    "left": -9999,
+    "vw": 390
+   }
+  ],
+  "navLinks": [],
+  "headerRect": {
+   "l": 0,
+   "r": 390,
+   "w": 390
+  },
+  "taResize": null,
+  "lineOverlaps": [],
+  "olInfo": [],
+  "gridInfo": null,
+  "ctaBtns": [],
+  "footCols": [],
+  "h1Info": {
+   "right": 366,
+   "vw": 342,
+   "txt": "Hat & tote customization"
+  }
+ },
+ "mobile:/contact": {
+  "vw": 390,
+  "clipped": [
+   {
+    "tag": "A",
+    "txt": "Skip to content",
+    "right": -9882,
+    "left": -9999,
+    "vw": 390
+   }
+  ],
+  "navLinks": [],
+  "headerRect": {
+   "l": 0,
+   "r": 390,
+   "w": 390
+  },
+  "taResize": "vertical",
+  "lineOverlaps": [],
+  "olInfo": [],
+  "gridInfo": null,
+  "ctaBtns": [],
+  "footCols": [],
+  "h1Info": {
+   "right": 366,
+   "vw": 342,
+   "txt": "Talk to the shop."
+  }
+ },
+ "mobile:/privacy": {
+  "vw": 390,
+  "clipped": [
+   {
+    "tag": "A",
+    "txt": "Skip to content",
+    "right": -9882,
+    "left": -9999,
+    "vw": 390
+   }
+  ],
+  "navLinks": [],
+  "headerRect": {
+   "l": 0,
+   "r": 390,
+   "w": 390
+  },
+  "taResize": null,
+  "lineOverlaps": [],
+  "olInfo": [],
+  "gridInfo": null,
+  "ctaBtns": [],
+  "footCols": [],
+  "h1Info": {
+   "right": 366,
+   "vw": 342,
+   "txt": "Small shop, small footprint."
+  }
+ },
+ "mobile:/workshop-rentals-fort-dodge-ia": {
+  "vw": 390,
+  "clipped": [
+   {
+    "tag": "A",
+    "txt": "Skip to content",
+    "right": -9882,
+    "left": -9999,
+    "vw": 390
+   }
+  ],
+  "navLinks": [],
+  "headerRect": {
+   "l": 0,
+   "r": 390,
+   "w": 390
+  },
+  "taResize": null,
+  "lineOverlaps": [],
+  "olInfo": [],
+  "gridInfo": null,
+  "ctaBtns": [],
+  "footCols": [],
+  "h1Info": {
+   "right": 366,
+   "vw": 342,
+   "txt": "The Workshop"
+  }
+ }
+}

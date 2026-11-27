@@ -112,7 +112,7 @@ def card_icon(kind):
         return ('<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M24 60a26 26 0 0 1 52 0" fill="#B4552D"/>'
                 '<ellipse cx="50" cy="64" rx="38" ry="10" fill="#E3A017"/>'
                 '<path d="M36 56q14-14 28 0" fill="none" stroke="#FBF7EF" stroke-width="4" stroke-linecap="round"/>'
-                '<circle cx="72" cy="34" r="4" fill="#61805A"/></svg>')
+                '<circle cx="72" cy="34" r="4" fill="#8C4A63"/></svg>')
     if kind == "tote":
         return ('<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M26 40h48l6 46H20Z" fill="#E3A017"/>'
                 '<path d="M36 40a14 14 0 0 1 28 0" fill="none" stroke="#33241A" stroke-width="5" stroke-linecap="round"/>'
@@ -132,7 +132,7 @@ def card_icon(kind):
         return ('<svg viewBox="0 0 100 100" aria-hidden="true"><rect x="18" y="26" width="64" height="42" rx="4" fill="#33241A" stroke="#E3A017" stroke-width="4"/>'
                 '<path d="M30 40h30 M30 52h22" stroke="#F7F1E6" stroke-width="4" stroke-linecap="round"/>'
                 '<path d="M50 68v10 M34 84h32" stroke="#E3A017" stroke-width="5" stroke-linecap="round"/>'
-                '<circle cx="76" cy="72" r="8" fill="#B4552D"/></svg>')
+                '<circle cx="76" cy="72" r="8" fill="#8C4A63"/></svg>')
     if kind == "shirt":
         return ('<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M36 24l14 8 14-8 16 12-8 12-4-3v33H32V45l-4 3-8-12Z" fill="#B4552D"/>'
                 '<path d="M40 52q10 8 20 0" fill="none" stroke="#FBF7EF" stroke-width="4" stroke-linecap="round"/></svg>')
@@ -190,7 +190,7 @@ def crumbs(items):
             lis.append(f'<li aria-current="page">{name}</li>')
         else:
             lis.append(f'<li><a href="{href}">{name}</a></li>')
-    return ('<nav class="crumbs" aria-label="Breadcrumb"><ol>' + "".join(lis) + "</ol></nav>")
+    return ('<nav class="crumbs" aria-label="Breadcrumb"><div class="wrap"><ol>' + "".join(lis) + "</ol></div></nav>")
 
 FOOT = (
     '<footer class="site"><div class="wrap"><div class="footgrid">'
