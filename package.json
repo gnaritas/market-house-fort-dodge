@@ -1,0 +1,9 @@
+{
+  "name": "market-house-fort-dodge-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Market House — retail & experience shop, 320 S 25th St, Fort Dodge IA. Template v2 (2026-11-26, t_d3705cb9).",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
